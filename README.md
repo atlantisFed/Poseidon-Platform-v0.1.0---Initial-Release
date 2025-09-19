@@ -191,22 +191,6 @@ Enable rapid environment provisioning without IT bottlenecks.
 **See Poseidon Platform in action powering a complete enterprise infrastructure:**
 
 ```
-Atlantis Federation Infrastructure (.atl domain)
-┌─────────────────────────────────────────────────────────┐
-│ TZ-270 Firewall → UDM-SE Core → Proxmox Cluster        │
-├─────────────────────────────────────────────────────────┤
-│                                                         │
-│ ├── atlfed.atl (Core Services) - Managed by Poseidon   │
-│ │   ├── keystone.atlfed.atl (Keycloak SSO) ✅          │
-│ │   ├── ldap-master-01/02.atlfed.atl (389DS) ✅        │
-│ │   ├── mail.atlfed.atl (Email Services) ✅            │
-│ │   ├── ca.atlfed.atl (Certificate Authority) ✅       │
-│ │   └── poseidon.atlfed.atl (Container Platform) ✅    │
-│ │                                                       │
-│ ├── ai.atl (AI/ML Services) - Self-Service Deployment  │
-│ └── services.atl (Applications) - User-Managed         │
-└─────────────────────────────────────────────────────────┘
-```
 
 **Key Integrations:**
 - **Authentication**: Keycloak OIDC + 389DS multi-master LDAP
