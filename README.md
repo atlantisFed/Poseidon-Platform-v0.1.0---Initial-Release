@@ -49,7 +49,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/poseidon-platform.git
+git clone https://github.com/atlantisfed/poseidon-platform.git
 cd poseidon-platform
 
 # Choose your deployment type
@@ -351,10 +351,8 @@ NETWORK_PROFILES={
 ## 🤝 Community & Support
 
 ### Get Help & Connect
-- **💬 GitHub Discussions**: [Ask questions and share ideas](https://github.com/yourusername/poseidon-platform/discussions)
-- **🐛 Bug Reports**: [Report issues](https://github.com/yourusername/poseidon-platform/issues)
-- **📧 Email**: [info@poseidon-platform.dev](mailto:info@poseidon-platform.dev)
-- **🐦 Twitter**: [@PoseidonPlatform](https://twitter.com/PoseidonPlatform)
+- **💬 GitHub Discussions**: [Ask questions and share ideas](https://github.com/atlantisfed/poseidon-platform/discussions)
+- **🐛 Bug Reports**: [Report issues](https://github.com/atlantisfed/poseidon-platform/issues)
 
 ### Contributing
 We welcome contributions of all kinds! See our [Contributing Guide](CONTRIBUTING.md) for:
@@ -373,11 +371,11 @@ We welcome contributions of all kinds! See our [Contributing Guide](CONTRIBUTING
 
 ## 📊 Project Statistics
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/poseidon-platform?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/poseidon-platform?style=social)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/poseidon-platform)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/poseidon-platform)
-![GitHub contributors](https://img.shields.io/github/contributors/yourusername/poseidon-platform)
+![GitHub stars](https://img.shields.io/github/stars/atlantisfed/poseidon-platform?style=social)
+![GitHub forks](https://img.shields.io/github/forks/atlantisfed/poseidon-platform?style=social)
+![GitHub issues](https://img.shields.io/github/issues/atlantisfed/poseidon-platform)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/atlantisfed/poseidon-platform)
+![GitHub contributors](https://img.shields.io/github/contributors/atlantisfed/poseidon-platform)
 
 ## 🏆 Recognition & Awards
 
