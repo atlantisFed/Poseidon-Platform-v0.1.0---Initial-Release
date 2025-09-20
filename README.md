@@ -186,10 +186,6 @@ Enable rapid environment provisioning without IT bottlenecks.
 - Database and service mocking for development
 - CI/CD pipeline integration
 
-## 🌟 Real-World Success Story: Atlantis Federation
-
-**See Poseidon Platform in action powering a complete enterprise infrastructure:**
-
 ```
 
 **Key Integrations:**
@@ -204,8 +200,6 @@ Enable rapid environment provisioning without IT bottlenecks.
 - **99.1% success rate** with automatic rollback on failures
 - **40% better resource utilization** vs manual VM management
 - **60% reduction** in IT support tickets
-
-[**View Complete Atlantis Federation Documentation →**](examples/atlantis-federation/README.md)
 
 ## 📚 Documentation
 
@@ -227,7 +221,6 @@ Enable rapid environment provisioning without IT bottlenecks.
 - **[Python SDK](docs/api/python-sdk.md)** - Python client library
 
 ### Examples & Tutorials
-- **[Atlantis Federation](examples/atlantis-federation/)** - Enterprise infrastructure example
 - **[Homelab Setup](examples/homelab/)** - Personal lab configuration
 - **[CI/CD Integration](examples/cicd/)** - Automated deployment pipelines
 
@@ -299,9 +292,9 @@ QUOTA_DEFAULTS={
 
 # Network configuration
 NETWORK_PROFILES={
-  "production": {"vlan": 10, "ip_range": "10.0.10.0/24"},
-  "staging": {"vlan": 20, "ip_range": "10.0.20.0/24"},
-  "development": {"vlan": 30, "ip_range": "10.0.30.0/24"}
+  "production": {"vlan": 10, "ip_range": "192.168.1.0/24"},
+  "staging": {"vlan": 20, "ip_range": "192.168.2.0/24"},
+  "development": {"vlan": 30, "ip_range": "192.168.3.0/24"}
 }
 ```
 
