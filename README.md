@@ -377,11 +377,116 @@ We welcome contributions of all kinds! See our [Contributing Guide](CONTRIBUTING
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/atlantisfed/poseidon-platform)
 ![GitHub contributors](https://img.shields.io/github/contributors/atlantisfed/poseidon-platform)
 
-## 🏆 Recognition & Awards
-
-- **Featured Project** - Proxmox Community Newsletter
-- **Top 10 Self-Hosted Tools 2025** - Awesome-Selfhosted
-- **Innovation Award** - HomeLab Conference 2025
-- **Open Source Excellence** - DevOps Weekly
-
 ## 📄 License & Legal
+
+This project is licensed under the **GNU General Public License v3.0** - see the [LICENSE](LICENSE) file for details.
+
+### Why GPL v3?
+We believe infrastructure tools should remain free and open. The GPL v3 ensures:
+- ✅ **Always free** for everyone to use, modify, and distribute
+- ✅ **Community improvements** are shared back to benefit all users
+- ✅ **Commercial use** is completely allowed and encouraged
+- ✅ **Enterprise support** can be offered by anyone
+- ✅ **No vendor lock-in** - you always have access to the source code
+
+### Commercial Support
+While the software is free, commercial support is available:
+- **Professional Services** - Custom development and integration
+- **Enterprise Support** - 24/7 support with SLA guarantees
+- **Training & Consulting** - On-site training and best practices
+- **Managed Hosting** - Fully managed Poseidon Platform instances
+
+Contact us at [enterprise@poseidon-platform.dev](mailto:enterprise@poseidon-platform.dev) for commercial inquiries.
+
+### Full GPL v3 License Text
+
+```
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2025 Atlantis Federation
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+```
+
+### Additional Legal Information
+
+#### Copyright Notice
+```
+Copyright (C) 2025 Atlantis Federation
+```
+
+#### License Summary
+- **License**: GNU General Public License v3.0
+- **Permissions**: Commercial use, Modification, Distribution, Patent use, Private use
+- **Conditions**: License and copyright notice, State changes, Disclose source, Same license
+- **Limitations**: Liability, Warranty
+
+#### Third-Party Dependencies
+This project uses various open-source libraries and frameworks:
+- **Django** - BSD License
+- **PostgreSQL** - PostgreSQL License
+- **Redis** - BSD License
+- **Docker** - Apache License 2.0
+- **And others** - See requirements files for complete list
+
+#### Contributing
+By contributing to this project, you agree that your contributions will be licensed under the GPL v3 license.
+
+#### Trademark Notice
+"Poseidon Platform" and related names and logos are trademarks of the Atlantis Federation.
+
+#### Contact Information
+- **Project Maintainer**: Atlantis Federation
+- **Email**: [info@atlantisfed.atl](mailto:info@atlantisfed.atl)
+- **GitHub**: [https://github.com/atlantisFed/poseidon-platform](https://github.com/atlantisFed/poseidon-platform)
+
+### License Compatibility
+The GPL v3 license is compatible with:
+- ✅ **GPL v2+** (can upgrade to GPL v3)
+- ✅ **LGPL v3** (can link)
+- ✅ **Apache 2.0** (can incorporate)
+- ✅ **MIT/BSD** (can incorporate)
+- ✅ **Most open source licenses**
+
+### For Distributors
+If you distribute this software:
+1. **Include the full license text**
+2. **Include copyright notices**
+3. **Make source code available**
+4. **Document any modifications made**
+5. **Use the same GPL v3 license**
+
+### For Enterprise Users
+The GPL v3 license allows you to:
+- ✅ **Use in production** without restrictions
+- ✅ **Modify for internal use** without sharing changes
+- ✅ **Deploy on internal networks** freely
+- ✅ **Integrate with proprietary systems** (with proper isolation)
+
+You must:
+- ⚠️ **Share source code** if you distribute modified versions
+- ⚠️ **Use GPL v3 license** for distributed modifications
+- ⚠️ **Include license and copyright notices**
+
+### Legal Disclaimer
+```
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
